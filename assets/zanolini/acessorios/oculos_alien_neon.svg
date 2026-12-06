@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <radialGradient id="skinShade" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F8D4B7"/>
+      <stop offset="74%" stop-color="#F2C4A2"/>
+      <stop offset="100%" stop-color="#D19773"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+
+  <g id="oculos_alien_neon" filter="url(#neonGlow)">
+    <path d="M88,158 L153,167 L155,188 C130,199 96,188 88,158 Z" fill="#0B1F06" stroke="#66E800" stroke-width="5.5"/>
+    <path d="M232,158 L167,167 L165,188 C190,199 224,188 232,158 Z" fill="#0B1F06" stroke="#66E800" stroke-width="5.5"/>
+    <polyline points="101,173 114,173 120,162 129,182 138,164 145,173" fill="none" stroke="#66E800" stroke-width="3.2" stroke-linecap="round"/>
+    <polyline points="175,173 184,164 191,182 200,162 206,173 219,173" fill="none" stroke="#66E800" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="90" y1="158" x2="70" y2="118" stroke="#66E800" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="230" y1="158" x2="250" y2="118" stroke="#66E800" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="70" cy="116" r="7" fill="#66E800"/>
+    <circle cx="250" cy="116" r="7" fill="#66E800"/>
+  </g>
+</svg>

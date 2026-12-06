@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs></defs>
+
+  <g id="cabelo_luzes">
+    <path d="M73,160 C68,98 114,68 166,71 C222,74 254,110 248,162 C230,140 208,134 186,143 C172,130 146,132 130,145 C106,136 88,142 73,160 Z" fill="#3A281E" stroke="#0D0D12" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M108,90 L132,130 L148,86 L172,132 L196,92 L214,130 C192,82 144,76 108,90 Z" fill="#E6D29B" stroke="#0D0D12" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

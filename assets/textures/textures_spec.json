@@ -1,0 +1,38 @@
+{
+  "render_philosophy": "2D bold-outlined characters composited over textured 3D/2.5D perspective environments",
+  "textures": {
+    "film_grain": {
+      "opacity": 0.045,
+      "blend_mode": "overlay",
+      "animated_seed": true,
+      "purpose": "Elimina aspecto de vetor flat barato e unifica personagem 2D com cenário 3D"
+    },
+    "environment_surfaces": {
+      "concrete_wall": { "base": "#2A3042", "noise_scale": 1.8, "roughness": 0.72 },
+      "warm_interior_plaster": { "base": "#ECE3CE", "noise_scale": 1.2, "roughness": 0.55 },
+      "cosmic_nebula": { "base": "#07091A", "clouds": ["#46354B", "#1E2849", "#66E800"], "stars": 85 },
+      "asphalt_street_3d": { "base": "#1E222B", "perspective_grid": true, "specular_sheen": 0.25 }
+    },
+    "vignette": {
+      "inner_radius": 0.58,
+      "outer_opacity": 0.52,
+      "color": "#05060A"
+    }
+  },
+  "lighting_integration": {
+    "rim_light_2d_on_3d": {
+      "enabled": true,
+      "modes": {
+        "emotional_gold": { "color": "#FDEA9D", "blur_px": 10, "offset_y": -3 },
+        "zanolini_neon": { "color": "#66E800", "blur_px": 14, "offset_y": 0 },
+        "power_crimson": { "color": "#FF1E1E", "blur_px": 16, "offset_y": 0 },
+        "domain_cyan": { "color": "#4DC3FF", "blur_px": 14, "offset_y": 0 }
+      }
+    },
+    "ground_contact_shadow": {
+      "color": "rgba(0,0,0,0.42)",
+      "blur_px": 12,
+      "scale_y": 0.28
+    }
+  }
+}

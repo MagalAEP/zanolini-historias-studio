@@ -1,0 +1,62 @@
+{
+  "system": "Zanolini Studio — Speed Graph (Velocity-Based Animation Library)",
+  "description": "Presets baseados em Gráfico de Velocidade (Speed Graph estilo After Effects): definem onde ocorre o pico de velocidade (px/s), rampa de aceleração (ease-in) e frenagem (ease-out) para movimentos profissionais.",
+  "presets": [
+    {
+      "id": "VEL-01",
+      "name": "Whip Entry (Entrada Chicote)",
+      "speed_profile": "Pico extremo logo no início (t=0.05..0.15) seguido de cauda longa de frenagem suave até zero",
+      "cubic_bezier": [0.08, 0.92, 0.18, 1.0],
+      "duration_ms": 340,
+      "peak_velocity_at": 0.08,
+      "motion_blur_strength": 0.85,
+      "use_cases": ["Entrada lateral do Zanolini no corte de 1.2s", "Slides rápidos de câmera", "Entrada de HUD/títulos"]
+    },
+    {
+      "id": "VEL-02",
+      "name": "Snap Pop Overshoot (Mola Cartunesca)",
+      "speed_profile": "Aceleração explosiva, cruza o alvo (velocidade positiva -> negativa curta) e assenta com bounce mínimo",
+      "cubic_bezier": [0.34, 1.56, 0.64, 1.0],
+      "duration_ms": 380,
+      "peak_velocity_at": 0.25,
+      "overshoot_pct": 108,
+      "use_cases": ["Troca de expressão facial", "Pop de badges (+1, 8.000)", "Surgimento dos óculos alien"]
+    },
+    {
+      "id": "VEL-03",
+      "name": "Anticipation Strike (Recuo + Golpe)",
+      "speed_profile": "Velocidade negativa breve (recuo 12% em 3 frames) -> pico máximo central -> parada seca",
+      "cubic_bezier": [0.68, -0.55, 0.27, 1.55],
+      "duration_ms": 460,
+      "peak_velocity_at": 0.55,
+      "impact_frames": 2,
+      "use_cases": ["Soco one-punch", "Grito jaw-drop", "Arremesso de objeto / cheque"]
+    },
+    {
+      "id": "VEL-04",
+      "name": "Bell Curve Smooth (Sino Simétrico)",
+      "speed_profile": "Começa em 0 px/s, pico suave no meio (t=0.50), desacelera suavemente até 0 px/s",
+      "cubic_bezier": [0.76, 0.0, 0.24, 1.0],
+      "duration_ms": 1100,
+      "peak_velocity_at": 0.5,
+      "use_cases": ["Slow push-in dramático (V3)", "Panorâmica em cenário 3D", "Aproximação de revelação"]
+    },
+    {
+      "id": "VEL-05",
+      "name": "Impact Brake (Choque / Parada Seca)",
+      "speed_profile": "Aceleração exponencial até o último frame (velocidade máxima no impacto) + camera shake pós-impacto",
+      "cubic_bezier": [0.7, 0.0, 0.84, 0.0],
+      "duration_ms": 220,
+      "peak_velocity_at": 0.96,
+      "post_shake": { "intensity_px": 18, "decay": 4.8 },
+      "use_cases": ["Martelo do juiz", "Queda de prato/objeto", "Blackout súbito"]
+    },
+    {
+      "id": "VEL-06",
+      "name": "Follow-Through Secondary (Bigode & Cabelo)",
+      "speed_profile": "Mola amortecida atrasada 45ms em relação ao movimento da cabeça principal",
+      "spring": { "stiffness": 190, "damping": 13, "delay_ms": 45 },
+      "use_cases": ["Bigode do Zanolini na fala", "Franja com luzes loiras", "Brinco de argola balançando"]
+    }
+  ]
+}

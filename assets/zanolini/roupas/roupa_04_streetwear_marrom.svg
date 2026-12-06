@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6B4229"/><stop offset="100%" stop-color="#452817"/></linearGradient></defs>
+  <path d="M68,300 C68,162 102,110 160,110 C218,110 252,162 252,300 Z" fill="url(#g)" stroke="#0D0D12" stroke-width="6"/>
+  <!-- Gola polo branca + meio ziper (ref. real Zanolini!) -->
+  <path d="M104,118 L155,148 L122,158 Z" fill="#F8FAFC" stroke="#0D0D12" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M216,118 L165,148 L198,158 Z" fill="#F8FAFC" stroke="#0D0D12" stroke-width="4.5" stroke-linejoin="round"/>
+  <line x1="160" y1="146" x2="160" y2="206" stroke="#D8DEE9" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="264" text-anchor="middle" font-family="Impact, sans-serif" font-size="30" fill="#F4D03F" stroke="#1E3A8A" stroke-width="2">ZANO</text>
+</svg>

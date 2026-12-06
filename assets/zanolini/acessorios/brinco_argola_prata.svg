@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs></defs>
+
+  <g id="brinco_argola_prata">
+    <circle cx="249" cy="188" r="10" fill="none" stroke="#D8DEE9" stroke-width="5"/>
+    <circle cx="249" cy="188" r="10" fill="none" stroke="#0D0D12" stroke-width="1.6"/>
+  </g>
+</svg>

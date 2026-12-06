@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <clipPath id="robeClip">
+      <path d="M58,302 C58,158 96,108 160,108 C224,108 262,158 262,302 Z"/>
+    </clipPath>
+    <linearGradient id="robeBlack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191D26"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </linearGradient>
+    <filter id="etGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Corpo do Roupão Preto -->
+  <path d="M58,302 C58,158 96,108 160,108 C224,108 262,158 262,302 Z" fill="url(#robeBlack)" stroke="#0D0D12" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Estampa de ETs e OVNIs Verde-Neon dentro do Roupão -->
+  <g clip-path="url(#robeClip)">
+    <!-- Alien 1 -->
+    <g transform="translate(106, 194) rotate(-12)">
+      <ellipse rx="14" ry="18" fill="#66E800" stroke="#0D0D12" stroke-width="2.5"/>
+      <ellipse cx="-5" cy="-1" rx="3.5" ry="6" transform="rotate(-18 -5 -1)" fill="#0D0D12"/>
+      <ellipse cx="5" cy="-1" rx="3.5" ry="6" transform="rotate(18 5 -1)" fill="#0D0D12"/>
+    </g>
+    <!-- Alien 2 -->
+    <g transform="translate(214, 192) rotate(14)">
+      <ellipse rx="14" ry="18" fill="#66E800" stroke="#0D0D12" stroke-width="2.5"/>
+      <ellipse cx="-5" cy="-1" rx="3.5" ry="6" transform="rotate(-18 -5 -1)" fill="#0D0D12"/>
+      <ellipse cx="5" cy="-1" rx="3.5" ry="6" transform="rotate(18 5 -1)" fill="#0D0D12"/>
+    </g>
+    <!-- Alien 3 -->
+    <g transform="translate(114, 272) rotate(8)">
+      <ellipse rx="13" ry="16" fill="#66E800" stroke="#0D0D12" stroke-width="2.5"/>
+      <ellipse cx="-4.5" cy="-1" rx="3" ry="5" transform="rotate(-18 -4.5 -1)" fill="#0D0D12"/>
+      <ellipse cx="4.5" cy="-1" rx="3" ry="5" transform="rotate(18 4.5 -1)" fill="#0D0D12"/>
+    </g>
+    <!-- OVNI 1 -->
+    <g transform="translate(206, 270) rotate(-8)">
+      <ellipse cx="0" cy="4" rx="22" ry="8" fill="#CBD5E1" stroke="#0D0D12" stroke-width="2.2"/>
+      <path d="M-11,2 C-11,-10 11,-10 11,2 Z" fill="#66E800" stroke="#0D0D12" stroke-width="2"/>
+      <circle cx="-10" cy="4" r="2.2" fill="#66E800"/><circle cx="0" cy="5" r="2.2" fill="#66E800"/><circle cx="10" cy="4" r="2.2" fill="#66E800"/>
+    </g>
+    <!-- Estrelinhas -->
+    <circle cx="92" cy="148" r="3" fill="#FFFFFF"/><circle cx="228" cy="150" r="3" fill="#FFFFFF"/><circle cx="186" cy="222" r="2.5" fill="#66E800"/>
+  </g>
+
+  <!-- Gola Xale do Roupão (em V profundo) -->
+  <path d="M112,112 L160,218 L208,112 L190,112 L160,180 L130,112 Z" fill="#232938" stroke="#0D0D12" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Borda Neon Sutil da Gola -->
+  <path d="M116,114 L160,214 L204,114" fill="none" stroke="#66E800" stroke-width="3" opacity="0.85" filter="url(#etGlow)"/>
+  <!-- Camisa interna preta no decote -->
+  <polygon points="134,114 186,114 160,176" fill="#0B0D12"/>
+
+  <!-- Faixa / Cinto do Roupão amarrado na cintura -->
+  <rect x="64" y="226" width="192" height="20" rx="8" fill="#2A3142" stroke="#0D0D12" stroke-width="5"/>
+  <path d="M150,244 L134,292 L152,292 L160,252 L168,292 L186,292 L170,244 Z" fill="#2A3142" stroke="#0D0D12" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="160" cy="236" r="11" fill="#66E800" stroke="#0D0D12" stroke-width="4"/>
+
+  <!-- Contorno externo final -->
+  <path d="M58,302 C58,158 96,108 160,108 C224,108 262,158 262,302 Z" fill="none" stroke="#0D0D12" stroke-width="6"/>
+</svg>

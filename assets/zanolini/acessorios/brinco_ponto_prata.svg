@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs></defs>
+
+  <g id="brinco_ponto_prata">
+    <circle cx="248" cy="186" r="6" fill="#E2E8F0" stroke="#0D0D12" stroke-width="2.5"/>
+    <circle cx="246" cy="184" r="2" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0E14"/>
+      <stop offset="100%" stop-color="#1A2233"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="316" height="92" rx="18" fill="url(#bgGrad)" stroke="#66E800" stroke-width="3"/>
+  <!-- Mini Zanolini Head Icon -->
+  <g transform="translate(50, 50)">
+    <circle r="28" fill="#F2C4A2" stroke="#0D0D12" stroke-width="3.5"/>
+    <!-- Hair dark base + blonde highlights -->
+    <path d="M-27,-4 C-28,-25 -10,-33 6,-31 C22,-29 30,-18 28,-4 C20,-13 8,-14 -4,-11 C-14,-8 -21,-9 -27,-4 Z" fill="#3A281E" stroke="#0D0D12" stroke-width="3"/>
+    <path d="M-14,-26 L-2,-15 L4,-27 L16,-14 L22,-22 C12,-31 -6,-31 -14,-26 Z" fill="#E6D29B"/>
+    <!-- Neon Alien Glasses -->
+    <g filter="url(#neonGlow)">
+      <path d="M-23,-3 L-3,-1 L-2,8 C-10,12 -21,9 -23,-3 Z" fill="#0B1F06" stroke="#66E800" stroke-width="2.5"/>
+      <path d="M23,-3 L3,-1 L2,8 C10,12 21,9 23,-3 Z" fill="#0B1F06" stroke="#66E800" stroke-width="2.5"/>
+      <line x1="-22" y1="-3" x2="-28" y2="-16" stroke="#66E800" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="22" y1="-3" x2="28" y2="-16" stroke="#66E800" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="-28" cy="-17" r="2.5" fill="#66E800"/>
+      <circle cx="28" cy="-17" r="2.5" fill="#66E800"/>
+    </g>
+    <!-- Signature Mustache -->
+    <path d="M-11,13 C-6,8 6,8 11,13 C7,16 -7,16 -11,13 Z" fill="#221916"/>
+    <!-- Smile -->
+    <path d="M-9,17 Q0,24 9,17 Z" fill="#FFFFFF" stroke="#0D0D12" stroke-width="2"/>
+    <!-- Silver Earring -->
+    <circle cx="28" cy="6" r="3" fill="none" stroke="#D8DEE9" stroke-width="2"/>
+  </g>
+  <text x="94" y="45" font-family="Impact, Arial Black, sans-serif" font-size="26" fill="#FFFFFF" letter-spacing="1">ZANOLINI</text>
+  <text x="95" y="68" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#66E800" letter-spacing="2">STUDIO · 2D OVER 3D</text>
+</svg>

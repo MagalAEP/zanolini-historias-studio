@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <radialGradient id="skinShade" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F8D4B7"/>
+      <stop offset="74%" stop-color="#F2C4A2"/>
+      <stop offset="100%" stop-color="#D19773"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+
+  <rect x="86" y="106" width="148" height="114" rx="34" fill="url(#skinShade)" stroke="#0D0D12" stroke-width="6.5"/>
+  <line x1="124" y1="106" x2="124" y2="166" stroke="#0D0D12" stroke-width="5.5"/>
+  <line x1="160" y1="106" x2="160" y2="166" stroke="#0D0D12" stroke-width="5.5"/>
+  <line x1="196" y1="106" x2="196" y2="166" stroke="#0D0D12" stroke-width="5.5"/>
+  <rect x="98" y="164" width="112" height="36" rx="16" fill="url(#skinShade)" stroke="#0D0D12" stroke-width="5.5"/>
+</svg>

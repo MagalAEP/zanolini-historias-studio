@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" width="320" height="420">
+  <defs>
+    <radialGradient id="skinShade" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F8D2B4"/>
+      <stop offset="72%" stop-color="#F2C4A2"/>
+      <stop offset="100%" stop-color="#D49A75"/>
+    </radialGradient>
+    <linearGradient id="hoodieYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7D633"/>
+      <stop offset="100%" stop-color="#D4A408"/>
+    </linearGradient>
+    <filter id="rimGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#66E800" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- LAYER 1: TORSO (Rounded dome, no neck, @historiasdertr rig) -->
+  <g id="torso_group">
+    <path d="M74,405 C74,295 104,254 160,254 C216,254 246,295 246,405 Z" fill="url(#hoodieYellow)" stroke="#0D0D12" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Hoodie collar & drawstrings -->
+    <path d="M112,262 Q160,295 208,262" fill="none" stroke="#0D0D12" stroke-width="5" stroke-linecap="round"/>
+    <line x1="142" y1="280" x2="140" y2="335" stroke="#0D0D12" stroke-width="4" stroke-linecap="round"/>
+    <line x1="178" y1="280" x2="180" y2="335" stroke="#0D0D12" stroke-width="4" stroke-linecap="round"/>
+    <!-- Mini Neon Alien Pin -->
+    <ellipse cx="202" cy="316" rx="10" ry="12" fill="#66E800" stroke="#0D0D12" stroke-width="2.5"/>
+    <ellipse cx="198" cy="315" rx="2.5" ry="4" transform="rotate(-18 198 315)" fill="#0D0D12"/>
+    <ellipse cx="206" cy="315" rx="2.5" ry="4" transform="rotate(18 206 315)" fill="#0D0D12"/>
+  </g>
+
+  <!-- LAYER 2: HEAD (Perfect geometric circle, no nose) -->
+  <g id="head_group" transform="translate(160, 178)">
+    <!-- Subtle silver hoop earring on left ear -->
+    <circle cx="84" cy="18" r="9" fill="none" stroke="#D8DEE9" stroke-width="4.5"/>
+    <circle cx="84" cy="18" r="9" fill="none" stroke="#0D0D12" stroke-width="1.5"/>
+
+    <!-- Main circular face -->
+    <circle id="face_base" r="84" fill="url(#skinShade)" stroke="#0D0D12" stroke-width="6"/>
+
+    <!-- LAYER 3: HAIR (Dark brown tapered sides + blonde-highlighted messy fringe) -->
+    <g id="hair_group">
+      <path d="M-83,-10 C-88,-68 -42,-96 6,-93 C58,-90 90,-56 84,-8 C68,-28 48,-34 26,-26 C12,-38 -12,-36 -28,-24 C-50,-32 -68,-26 -83,-10 Z" fill="#3A281E" stroke="#0D0D12" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Blonde highlights chunks -->
+      <path d="M-48,-76 L-26,-38 L-12,-78 L12,-36 L34,-74 L52,-38 C32,-82 -14,-88 -48,-76 Z" fill="#E6D29B" stroke="#0D0D12" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+
+    <!-- LAYER 4: EYES & BROWS -->
+    <g id="eyes_group">
+      <ellipse cx="-28" cy="-4" rx="16" ry="18" fill="#FFFFFF" stroke="#0D0D12" stroke-width="4.5"/>
+      <ellipse cx="28" cy="-4" rx="16" ry="18" fill="#FFFFFF" stroke="#0D0D12" stroke-width="4.5"/>
+      <circle cx="-25" cy="-2" r="7.5" fill="#141215"/>
+      <circle cx="31" cy="-2" r="7.5" fill="#141215"/>
+      <circle cx="-22" cy="-6" r="3" fill="#FFFFFF"/>
+      <circle cx="34" cy="-6" r="3" fill="#FFFFFF"/>
+      <!-- Expressive Brows -->
+      <path id="brow_l" d="M-47,-28 Q-28,-38 -11,-26" fill="none" stroke="#221916" stroke-width="6" stroke-linecap="round"/>
+      <path id="brow_r" d="M11,-26 Q28,-38 47,-28" fill="none" stroke="#221916" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- LAYER 5: SIGNATURE MUSTACHE (Separate pivot for follow-through) -->
+    <g id="mustache_pivot" transform="translate(0, 29)">
+      <path d="M-32,6 C-22,-10 -5,-9 0,-2 C5,-9 22,-10 32,6 C20,10 8,7 0,5 C-8,7 -20,10 -32,6 Z" fill="#221916" stroke="#0D0D12" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- LAYER 6: MOUTH -->
+    <g id="mouth_group" transform="translate(0, 44)">
+      <path d="M-24,0 Q0,24 24,0 Z" fill="#FFFFFF" stroke="#0D0D12" stroke-width="4.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- LAYER 7: OPTIONAL ALIEN GLASSES (toggle display:inline for hype/climax) -->
+    <g id="alien_glasses" display="none" filter="url(#rimGlow)">
+      <path d="M-66,-10 L-6,-2 L-4,18 C-26,28 -58,18 -66,-10 Z" fill="#0B1F06" stroke="#66E800" stroke-width="5"/>
+      <path d="M66,-10 L6,-2 L4,18 C26,28 58,18 66,-10 Z" fill="#0B1F06" stroke="#66E800" stroke-width="5"/>
+      <polyline points="-54,4 -42,4 -36,-6 -28,12 -20,-4 -14,4" fill="none" stroke="#66E800" stroke-width="3" stroke-linecap="round"/>
+      <polyline points="14,4 22,-4 28,12 36,-6 42,4 54,4" fill="none" stroke="#66E800" stroke-width="3" stroke-linecap="round"/>
+      <line x1="-64" y1="-10" x2="-82" y2="-46" stroke="#66E800" stroke-width="5" stroke-linecap="round"/>
+      <line x1="64" y1="-10" x2="82" y2="-46" stroke="#66E800" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="-82" cy="-48" r="6" fill="#66E800"/>
+      <circle cx="82" cy="-48" r="6" fill="#66E800"/>
+    </g>
+  </g>
+</svg>

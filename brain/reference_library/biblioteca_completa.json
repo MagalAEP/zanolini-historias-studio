@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "source_channel": "@historiasdertr",
+    "series": "Nesse Mundo",
+    "protagonist_template": "Lucas Zanolini (@Zanolini1 / @zanoliniii)",
+    "aspect_ratio": "9:16",
+    "capture_note": "Construido a partir de 12 frames reais extraidos (3 HD + 9 frames internos inicio/meio/fim) e transcricoes oficiais dos 3 Shorts; reproducao continua no player do YouTube bloqueada no ambiente (Video unavailable sem login)."
+  },
+  "videos": [
+    {
+      "id": "V1",
+      "youtube_id": "ZLIJv3V_1bo",
+      "episode": "#57",
+      "title": "Sobrou UM pedaco de pizza... e abriram a EXPANSAO DE DOMINIO",
+      "duration": "2:43",
+      "theme": "expansao_de_dominio_anime_gag",
+      "measured_palette_hex": ["#586684", "#02010A", "#FCF6D8", "#46354B", "#1E2849", "#C0B989", "#0B0E23", "#A27E63"]
+    },
+    {
+      "id": "V2",
+      "youtube_id": "VXTq8vbmT3Q",
+      "episode": "#52",
+      "title": "Nesse mundo, um medidor mostra o seu NIVEL DE PODER... e o dele era ZERO",
+      "duration": "2:21",
+      "theme": "nivel_de_poder_dragonball_paodequeijo",
+      "measured_palette_hex": ["#2B1810", "#A66727", "#C38A55", "#161319", "#0E0504", "#79562E", "#F2E5D8", "#742A1C"]
+    },
+    {
+      "id": "V3",
+      "youtube_id": "eN6VCSo8V7g",
+      "episode": "#2",
+      "title": "Nesse mundo, voce so vive enquanto falam o seu nome",
+      "duration": "1:55",
+      "theme": "fabula_emocional_plot_twist",
+      "measured_palette_hex": ["#0D0B12", "#201A23", "#07070E", "#522A38", "#FDEA9D", "#030205", "#B18368", "#1F1018"]
+    }
+  ],
+  "protagonist_zanolini": {
+    "style_dna": {
+      "head_shape": "geometric_circle",
+      "nose": "none",
+      "neck": "none",
+      "outline_hex": "#0D0D12",
+      "outline_px_1080p": 4,
+      "torso_shape": "rounded_dome",
+      "hands": "mitten_pill_default_detailed_on_mudra_closeup"
+    },
+    "identity_locks": {
+      "skin_hex": ["#F2C4A2", "#D9A17E"],
+      "hair_base_hex": "#3A281E",
+      "hair_highlights_hex": "#E6D29B",
+      "hair_style": "short_tapered_sides_textured_messy_fringe_blonde_highlights",
+      "mustache_hex": "#221916",
+      "earring": "small_silver_hoop_left_ear",
+      "signature_aura_hex": "#66E800",
+      "optional_prop": "neon_green_alien_glasses_with_antennae"
+    },
+    "outfits": {
+      "default": { "name": "streetwear_zanolini", "colors": ["#5C3824", "#F5F5F5", "#111111"] },
+      "V1_copiao": { "name": "moletom_amarelo_pin_alien", "colors": ["#F2C811", "#C49B0B", "#66E800"] },
+      "V2_caio": { "name": "oversized_listrada", "colors": ["#161319", "#F07C19", "#66E800"] },
+      "V3_ninguem": { "name": "moletom_teal_e_versao_idoso", "colors": ["#248F9E", "#D5D8DC"] },
+      "modo_alien": { "name": "camisa_preta_aliens_oculos_neon", "colors": ["#0D0E12", "#66E800"] }
+    }
+  },
+  "expressions": [
+    { "id": "EXP-01", "name": "deadpan_desligado", "eyes": "half_lidded_flat", "brows": "flat_low", "mouth": "short_horizontal_line" },
+    { "id": "EXP-02", "name": "timido_pode_passar", "eyes": "round_side_glance", "brows": "raised_inner", "mouth": "small_unsure_curve" },
+    { "id": "EXP-03", "name": "alegre_empolgado", "eyes": "large_oval_specular", "brows": "high_arched", "mouth": "wide_white_smile" },
+    { "id": "EXP-04", "name": "desdem_rivalidade", "eyes": "narrowed_focused", "brows": "thick_v_angle", "mouth": "small_frown_arc" },
+    { "id": "EXP-05", "name": "furia_power_up", "eyes": "wide_white_tiny_pupil", "brows": "sharp_diagonal_35deg", "mouth": "huge_gritted_teeth_grid", "fx": ["white_lightning", "aura_glow", "shake"] },
+    { "id": "EXP-06", "name": "modo_dominio_despertar", "eyes": "glowing_orbs_lens_flare", "brows": "glowing_focused", "mouth": "hidden_by_mudra_or_smirk", "fx": ["radial_eye_glow", "backlit_halo"] },
+    { "id": "EXP-07", "name": "gag_surto_jaw_drop", "eyes": "squeezed_top_wide", "brows": "off_top", "mouth": "elongated_full_height_jaw_drop_saliva", "fx": ["black_void", "split_screen_3col"] },
+    { "id": "EXP-08", "name": "choque_desespero", "eyes": "huge_white_pinpoint_pupil", "brows": "high_thin_trembling", "mouth": "open_dark_O" },
+    { "id": "EXP-09", "name": "ternura_melancolia", "eyes": "closed_downward_arcs", "brows": "soft_tilted", "mouth": "small_whisper_o_or_soft_smile", "fx": ["pink_blush", "warm_rim_light"] },
+    { "id": "EXP-10", "name": "caos_ansioso_zanolini", "eyes": "bug_eyed_darting", "brows": "asymmetric_one_up", "mouth": "nervous_wide_grin_vibrating_mustache", "fx": ["anxiety_jitter_lines"] }
+  ],
+  "facial_motion_mechanics": [
+    { "id": "FM-01", "name": "snappy_expression_pop", "mechanism": "1-2f swap + head scale overshoot 100->108->100%", "timing_status": "estimate_validate_with_video" },
+    { "id": "FM-02", "name": "pupil_shrink_dread", "mechanism": "pupil 100->35% in 2-3f + micro jitter +-2px", "timing_status": "estimate_validate_with_video" },
+    { "id": "FM-03", "name": "jaw_drop_smear", "mechanism": "vertical mouth stretch 400-600% in 2f + 2f vibrate loop", "timing_status": "observed_V1_frame3" },
+    { "id": "FM-04", "name": "mustache_secondary_lipsync", "mechanism": "3-4 fixed mouth shapes; mustache pivots +-2-4px with speech", "timing_status": "zanolini_rig_rule" },
+    { "id": "FM-05", "name": "power_up_staircase", "mechanism": "deadpan -> brow drop -> shadow -> glowing eyes -> gritted teeth + lightning", "timing_status": "observed_V2_frames" }
+  ],
+  "camera_and_vfx": {
+    "camera": ["hard_cut_1.5_3.5s", "punch_in_zoom_snap", "slow_push_in_emotional", "camera_shake_xy", "vertical_3col_split_screen", "blackout_glowing_eyes"],
+    "vfx": ["white_lightning_bolts", "translucent_domain_bubbles", "radial_sunburst", "golden_particles_confetti", "warm_rim_light", "ghost_opacity_fade"],
+    "hud": ["floating_power_counter", "scouter_red_overlay", "red_life_badge", "golden_plus_one_pop", "condensed_outlined_captions", "episode_lower_third"]
+  },
+  "environments": [
+    "AMB-01 Sala de Casa", "AMB-02 Corredor/Cantina Escolar", "AMB-03 Dominio dos Lapis Cosmico",
+    "AMB-04 Ponto de Onibus / Maternidade", "AMB-05 Rua Diurna", "AMB-06 Campo do Pao de Queijo",
+    "AMB-07 Patio Escola / Chafariz", "AMB-08 Estudio TV Plantao", "AMB-09 Arena Radial de Poder",
+    "AMB-10 Estadio Lotado", "AMB-11 Asilo / Cadeira Vazia", "AMB-12 Leilao & Cartorio",
+    "AMB-13 Quarto da Costureira (Noite)", "AMB-14 Quarto Abrigo / Porta na Chuva"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "library_name": "Zanolini Animation Studio — Biblioteca Local Completa",
+  "style": "Personagens 2D contorno preto sobre cenários 3D texturizados (@historiasdertr)",
+  "protagonist": "Lucas Zanolini (@Zanolini1 / @zanoliniii)",
+  "zanolini": {
+    "rosto": [
+      "assets/zanolini/rosto/bigode_pivot.svg",
+      "assets/zanolini/rosto/cabelo_luzes.svg",
+      "assets/zanolini/rosto/rosto_base.svg",
+      "assets/zanolini/rosto/rosto_completo.svg"
+    ],
+    "acessorios": [
+      "assets/zanolini/acessorios/anel_dourado.svg",
+      "assets/zanolini/acessorios/brinco_argola_prata.svg",
+      "assets/zanolini/acessorios/brinco_ponto_prata.svg",
+      "assets/zanolini/acessorios/oculos_alien_neon.svg",
+      "assets/zanolini/acessorios/pin_alien_peito.svg"
+    ],
+    "roupas": [
+      "assets/zanolini/roupas/roupa_01_moletom_amarelo.svg",
+      "assets/zanolini/roupas/roupa_02_listrada_laranja.svg",
+      "assets/zanolini/roupas/roupa_03_moletom_teal.svg",
+      "assets/zanolini/roupas/roupa_04_streetwear_marrom.svg",
+      "assets/zanolini/roupas/roupa_05_camiseta_branca_oversized.svg",
+      "assets/zanolini/roupas/roupa_06_camisa_alien_neon.svg",
+      "assets/zanolini/roupas/roupa_07_roupao_et_zanolini.svg"
+    ],
+    "expressoes": [
+      "assets/zanolini/expressoes/EXP-01_deadpan.svg",
+      "assets/zanolini/expressoes/EXP-02_timido.svg",
+      "assets/zanolini/expressoes/EXP-03_alegre_sorriso.svg",
+      "assets/zanolini/expressoes/EXP-04_rivalidade.svg",
+      "assets/zanolini/expressoes/EXP-05_furia_8000.svg",
+      "assets/zanolini/expressoes/EXP-06_dominio_glow.svg",
+      "assets/zanolini/expressoes/EXP-07_jaw_drop_gag.svg",
+      "assets/zanolini/expressoes/EXP-08_choque_pupila.svg",
+      "assets/zanolini/expressoes/EXP-09_ternura.svg",
+      "assets/zanolini/expressoes/EXP-10_caos_ansioso.svg"
+    ],
+    "poses_maos": [
+      "assets/zanolini/poses_maos/mao_joinha.svg",
+      "assets/zanolini/poses_maos/mao_mudra_dominio.svg",
+      "assets/zanolini/poses_maos/mao_pilula_idle.svg",
+      "assets/zanolini/poses_maos/mao_pode_passar.svg",
+      "assets/zanolini/poses_maos/mao_soco_impacto.svg"
+    ],
+    "png_transparente": [
+      "assets/zanolini/png_transparente/EXP-01_deadpan.png",
+      "assets/zanolini/png_transparente/EXP-05_furia_8000.png",
+      "assets/zanolini/png_transparente/EXP-06_dominio_glow.png",
+      "assets/zanolini/png_transparente/EXP-07_jaw_drop_gag.png",
+      "assets/zanolini/png_transparente/EXP-10_caos_ansioso.png",
+      "assets/zanolini/png_transparente/bigode_pivot.png",
+      "assets/zanolini/png_transparente/brinco_argola_prata.png",
+      "assets/zanolini/png_transparente/cabelo_luzes.png",
+      "assets/zanolini/png_transparente/mao_mudra_dominio.png",
+      "assets/zanolini/png_transparente/oculos_alien_neon.png",
+      "assets/zanolini/png_transparente/rosto_base.png",
+      "assets/zanolini/png_transparente/rosto_completo.png",
+      "assets/zanolini/png_transparente/roupa_01_moletom_amarelo.png",
+      "assets/zanolini/png_transparente/roupa_04_streetwear_marrom.png",
+      "assets/zanolini/png_transparente/roupa_05_camiseta_branca_oversized.png",
+      "assets/zanolini/png_transparente/roupa_06_camisa_alien_neon.png",
+      "assets/zanolini/png_transparente/roupa_07_roupao_et_zanolini.png",
+      "assets/zanolini/png_transparente/zanolini_rig.png"
+    ]
+  },
+  "personagens_secundarios": [
+    "assets/personagens_secundarios/mae_lucia.svg",
+    "assets/personagens_secundarios/rival_perola.svg",
+    "assets/personagens_secundarios/valentao_tonhao.svg",
+    "assets/personagens_secundarios/vilao_kragao.svg"
+  ],
+  "ambientes_3d": [
+    "assets/ambientes_3d/amb_01_dominio_cosmico_3d.png",
+    "assets/ambientes_3d/amb_02_arena_sunburst_3d.png",
+    "assets/ambientes_3d/amb_03_quarto_noturno_neon_3d.png",
+    "assets/ambientes_3d/amb_04_pista_militar_3d.png",
+    "assets/ambientes_3d/amb_05_deserto_perspectiva_3d.png",
+    "assets/ambientes_3d/amb_06_sala_escola_3d.png"
+  ],
+  "motion": [
+    "motion/MOTION_CURVES.md",
+    "motion/motion_engine.js",
+    "motion/speed_graph_presets.json"
+  ],
+  "projects": [
+    "projects/3_roteiros_originais_zanolini.md",
+    "projects/ep01_pepsi_caca.json",
+    "projects/ep02_guerra_emas.json",
+    "projects/ep03_clipe_casa.json",
+    "projects/ep04_zanolini_roupao_et.json",
+    "projects/ep04_zanolini_roupao_et.md"
+  ],
+  "rendered_videos": [
+    "output/ep01_pepsi_caca.mp4",
+    "output/ep02_guerra_emas.mp4",
+    "output/ep03_clipe_casa.mp4",
+    "output/ep04_zanolini_roupao_et.mp4"
+  ],
+  "reference_images": [
+    "brain/reference_library/imagens_referencia/VXTq8vbmT3Q_maxresdefault.jpg",
+    "brain/reference_library/imagens_referencia/ZLIJv3V_1bo_maxresdefault.jpg",
+    "brain/reference_library/imagens_referencia/eN6VCSo8V7g_maxresdefault.jpg",
+    "brain/reference_library/imagens_referencia/famousbirthdays.jpg",
+    "brain/reference_library/imagens_referencia/yt_avatar.jpg",
+    "brain/reference_library/imagens_referencia/yt_thumb1.jpg",
+    "brain/reference_library/imagens_referencia/yt_thumb2.jpg"
+  ]
+}

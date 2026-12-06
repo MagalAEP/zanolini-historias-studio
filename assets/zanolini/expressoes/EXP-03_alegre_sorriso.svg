@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <radialGradient id="skinShade" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F8D4B7"/>
+      <stop offset="74%" stop-color="#F2C4A2"/>
+      <stop offset="100%" stop-color="#D19773"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+  
+  <g id="brinco_argola_prata">
+    <circle cx="249" cy="188" r="10" fill="none" stroke="#D8DEE9" stroke-width="5"/>
+    <circle cx="249" cy="188" r="10" fill="none" stroke="#0D0D12" stroke-width="1.6"/>
+  </g>
+  <circle cx="160" cy="170" r="88" fill="url(#skinShade)" stroke="#0D0D12" stroke-width="6"/>
+  
+  <g id="cabelo_luzes">
+    <path d="M73,160 C68,98 114,68 166,71 C222,74 254,110 248,162 C230,140 208,134 186,143 C172,130 146,132 130,145 C106,136 88,142 73,160 Z" fill="#3A281E" stroke="#0D0D12" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M108,90 L132,130 L148,86 L172,132 L196,92 L214,130 C192,82 144,76 108,90 Z" fill="#E6D29B" stroke="#0D0D12" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <ellipse cx="130" cy="165" rx="16" ry="18" fill="#FFFFFF" stroke="#0D0D12" stroke-width="4.5"/>
+  <ellipse cx="190" cy="165" rx="16" ry="18" fill="#FFFFFF" stroke="#0D0D12" stroke-width="4.5"/>
+  <circle cx="133" cy="166" r="7.5" fill="#141215"/><circle cx="193" cy="166" r="7.5" fill="#141215"/>
+  <circle cx="136" cy="162" r="3" fill="#FFFFFF"/><circle cx="196" cy="162" r="3" fill="#FFFFFF"/>
+  <path d="M112,138 Q130,128 148,139" fill="none" stroke="#221916" stroke-width="6" stroke-linecap="round"/>
+  <path d="M172,139 Q190,128 208,138" fill="none" stroke="#221916" stroke-width="6" stroke-linecap="round"/>
+  <path d="M134,214 Q160,242 186,214 Z" fill="#FFFFFF" stroke="#0D0D12" stroke-width="4.5"/>
+  
+  <g id="bigode_pivot">
+    <path d="M126,204 C138,187 154,188 160,196 C166,188 182,187 194,204 C180,209 168,206 160,204 C152,206 140,209 126,204 Z" fill="#221916" stroke="#0D0D12" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+</svg>

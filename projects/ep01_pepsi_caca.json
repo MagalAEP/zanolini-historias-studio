@@ -1,0 +1,78 @@
+{
+  "title": "O Caça Militar da Pepsi (1996)",
+  "narration": "Em 1996, a Pepsi prometeu um caça de guerra por pontos, e o Zanolini decidiu cobrar! Seattle, oito da noite. O comercial brincou: sete milhões de pontos valem um jato Harrier. Só que esqueceram de escrever que era piada! Nas letras miúdas, cada ponto custava dez centavos. Ele juntou investidores e mandou um cheque de setecentos mil dólares pra Pepsi! A empresa devolveu dois cupons de refrigerante grátis. Zanolini processou a empresa inteira, virou a maior aula de contrato do mundo. Sempre leia as letras miúdas: menos foco, mais ansiedade!",
+  "scenes": [
+    {
+      "env": "runway3d",
+      "expr": "EXP-06",
+      "outfit": "alien",
+      "glasses": true,
+      "hud": "1996 · PEPSI",
+      "cap": "UM CAÇA POR PONTOS?!",
+      "shake": 6
+    },
+    {
+      "env": "night3d",
+      "expr": "EXP-01",
+      "outfit": "brown",
+      "glasses": false,
+      "hud": "SEATTLE · 20H",
+      "cap": "ZANOLINI DECIDIU COBRAR",
+      "shake": 0
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-10",
+      "outfit": "yellow",
+      "glasses": false,
+      "hud": "7.000.000 PTS",
+      "cap": "ESQUECERAM O 'É PIADA'",
+      "shake": 8
+    },
+    {
+      "env": "cosmic3d",
+      "expr": "EXP-03",
+      "outfit": "yellow",
+      "glasses": false,
+      "hud": "US$ 0,10 / PT",
+      "cap": "BRECHA NAS LETRAS MIÚDAS!",
+      "shake": 0
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-03",
+      "outfit": "brown",
+      "glasses": true,
+      "hud": "US$ 700.000",
+      "cap": "MANDOU O CHEQUE PRA PEPSI!",
+      "shake": 10
+    },
+    {
+      "env": "night3d",
+      "expr": "EXP-08",
+      "outfit": "teal",
+      "glasses": false,
+      "hud": "2 CUPONS?!",
+      "cap": "DEVOLVERAM 2 CUPONS...",
+      "shake": 0
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-05",
+      "outfit": "alien",
+      "glasses": false,
+      "hud": "PROCESSO!",
+      "cap": "PROCESSOU A EMPRESA!",
+      "shake": 18
+    },
+    {
+      "env": "runway3d",
+      "expr": "EXP-07",
+      "outfit": "yellow",
+      "glasses": true,
+      "hud": "-FOCO +ANSIEDADE",
+      "cap": "LEIA AS LETRAS MIÚDAS!!",
+      "shake": 12
+    }
+  ]
+}

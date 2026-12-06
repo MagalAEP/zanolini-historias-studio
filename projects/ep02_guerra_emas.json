@@ -1,0 +1,78 @@
+{
+  "title": "A Guerra da Austrália contra Emas (1932)",
+  "narration": "Em 1932, um país inteiro declarou guerra contra vinte mil emas, e perdeu! Novembro, oeste da Austrália. As aves invadiram todas as fazendas. O governo mandou soldados com metralhadoras pesadas. Só que na primeira emboscada, as armas travaram e as emas correram a cinquenta por hora! Os soldados perseguiram de caminhão e bateram direto na cerca. As aves se dividiram em esquadrões táticos com vigias. O exército recuou derrotado! A Austrália tem canguru lutador e perdeu pra pássaro que nem voa!",
+  "scenes": [
+    {
+      "env": "desert3d",
+      "expr": "EXP-10",
+      "outfit": "brown",
+      "glasses": false,
+      "hud": "AUSTRÁLIA · 1932",
+      "cap": "GUERRA CONTRA EMAS?!",
+      "shake": 8
+    },
+    {
+      "env": "desert3d",
+      "expr": "EXP-01",
+      "outfit": "yellow",
+      "glasses": false,
+      "hud": "20.000 EMAS",
+      "cap": "INVADIRAM AS FAZENDAS",
+      "shake": 0
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-04",
+      "outfit": "stripe",
+      "glasses": false,
+      "hud": "EXÉRCITO ATIVADO",
+      "cap": "MANDARAM METRALHADORAS!",
+      "shake": 10
+    },
+    {
+      "env": "desert3d",
+      "expr": "EXP-08",
+      "outfit": "yellow",
+      "glasses": false,
+      "hud": "50 KM/H!!",
+      "cap": "A ARMA TRAVOU NA HORA!",
+      "shake": 12
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-07",
+      "outfit": "brown",
+      "glasses": false,
+      "hud": "BATEU NA CERCA",
+      "cap": "PERSEGUIÇÃO DEU ERRADO!",
+      "shake": 16
+    },
+    {
+      "env": "cosmic3d",
+      "expr": "EXP-06",
+      "outfit": "alien",
+      "glasses": true,
+      "hud": "TÁTICA DAS EMAS",
+      "cap": "ELAS TINHAM VIGIAS!!",
+      "shake": 0
+    },
+    {
+      "env": "night3d",
+      "expr": "EXP-05",
+      "outfit": "stripe",
+      "glasses": false,
+      "hud": "DERROTA OFICIAL",
+      "cap": "O EXÉRCITO RECUOU!",
+      "shake": 14
+    },
+    {
+      "env": "desert3d",
+      "expr": "EXP-03",
+      "outfit": "yellow",
+      "glasses": true,
+      "hud": "EMAS 1 × 0 PAÍS",
+      "cap": "PÁSSARO QUE NEM VOA!!",
+      "shake": 6
+    }
+  ]
+}

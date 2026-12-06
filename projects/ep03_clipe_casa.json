@@ -1,0 +1,69 @@
+{
+  "title": "De 1 Clipe de Papel até uma Casa (2005)",
+  "narration": "Em 2005, um cara trocou um clipe de papel vermelho por uma casa inteira! Montreal, Canadá, julho de 2005. Ele olhou pro clipe na mesa e lançou o desafio online. Primeiro trocou por uma caneta de peixe, depois uma maçaneta, depois um gerador! Logo veio uma van, um contrato musical e uma tarde inteira com Alice Cooper. Até que conseguiu um papel real num filme de Hollywood! Uma cidade pequena quis tanto esse papel que ofereceu uma casa de dois andares. Um ano depois, sem gastar um centavo, ele entrou pela porta da própria casa!",
+  "scenes": [
+    {
+      "env": "night3d",
+      "expr": "EXP-03",
+      "outfit": "teal",
+      "glasses": false,
+      "hud": "MONTREAL · 2005",
+      "cap": "1 CLIPE POR UMA CASA?!",
+      "shake": 0
+    },
+    {
+      "env": "night3d",
+      "expr": "EXP-01",
+      "outfit": "brown",
+      "glasses": false,
+      "hud": "R$ 0,05",
+      "cap": "LANÇOU O DESAFIO ONLINE",
+      "shake": 0
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-10",
+      "outfit": "yellow",
+      "glasses": false,
+      "hud": "TROCA #4",
+      "cap": "CANETA → GERADOR!!",
+      "shake": 6
+    },
+    {
+      "env": "cosmic3d",
+      "expr": "EXP-03",
+      "outfit": "yellow",
+      "glasses": true,
+      "hud": "TROCA #9",
+      "cap": "VAN + CONTRATO MUSICAL!",
+      "shake": 8
+    },
+    {
+      "env": "sunburst3d",
+      "expr": "EXP-06",
+      "outfit": "alien",
+      "glasses": true,
+      "hud": "HOLLYWOOD!",
+      "cap": "PAPEL EM FILME REAL!",
+      "shake": 10
+    },
+    {
+      "env": "cosmic3d",
+      "expr": "EXP-05",
+      "outfit": "yellow",
+      "glasses": false,
+      "hud": "OFERTA FINAL",
+      "cap": "UMA CASA DE 2 ANDARES!",
+      "shake": 16
+    },
+    {
+      "env": "night3d",
+      "expr": "EXP-03",
+      "outfit": "teal",
+      "glasses": true,
+      "hud": "R$ 0 GASTOS",
+      "cap": "ENTROU NA PRÓPRIA CASA!",
+      "shake": 0
+    }
+  ]
+}

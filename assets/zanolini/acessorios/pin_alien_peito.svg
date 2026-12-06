@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs></defs>
+
+  <g id="pin_alien_peito">
+    <ellipse cx="160" cy="160" rx="52" ry="64" fill="#66E800" stroke="#0D0D12" stroke-width="6"/>
+    <ellipse cx="138" cy="155" rx="14" ry="22" transform="rotate(-20 138 155)" fill="#0D0D12"/>
+    <ellipse cx="182" cy="155" rx="14" ry="22" transform="rotate(20 182 155)" fill="#0D0D12"/>
+    <circle cx="134" cy="148" r="4" fill="#FFFFFF"/>
+    <circle cx="178" cy="148" r="4" fill="#FFFFFF"/>
+  </g>
+</svg>
