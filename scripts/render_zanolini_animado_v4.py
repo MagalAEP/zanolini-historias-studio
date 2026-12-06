@@ -270,14 +270,20 @@ function drawArticulatedZanolini(ctx, x, y, scScale, opts) {
   ctx.beginPath(); ctx.arc(0, 6, 11, 0, Math.PI*2); ctx.stroke();
   ctx.restore();
 
-  // Main rounded head with soft 2.5D shading + rim light!
-  const fg = ctx.createRadialGradient(-24, -28, 18, 0, 0, 115);
-  fg.addColorStop(0, '#F7CFB1'); fg.addColorStop(0.75, '#EBB896'); fg.addColorStop(1, '#CC926E');
-  ctx.fillStyle = fg; ctx.strokeStyle = '#14141A'; ctx.lineWidth = 5.5;
-  ctx.beginPath(); ctx.ellipse(0, 0, 100, 96, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
-  // Warm rim light on outer cheek
-  ctx.strokeStyle = rimColor; ctx.lineWidth = 3.5; ctx.globalAlpha = 0.72;
-  ctx.beginPath(); ctx.arc(0, 0, 94, -0.5, 1.2); ctx.stroke();
+  // Main rounded head — CRISP 2D FLAT CEL-SHADED FILL for strong 2D-vs-3D contrast!
+  ctx.fillStyle = '#F2C19E'; ctx.strokeStyle = '#111116'; ctx.lineWidth = 5.5;
+  ctx.beginPath(); ctx.ellipse(0, 0, 100, 96, 0, 0, Math.PI*2); ctx.fill();
+  // Clean 2D cel-shadow crescent on bottom-right edge (no muddy 3D gradient!)
+  ctx.save(); ctx.clip();
+  ctx.fillStyle = '#DFAA84';
+  ctx.beginPath(); ctx.arc(16, 18, 98, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = '#F2C19E';
+  ctx.beginPath(); ctx.arc(-6, -8, 92, 0, Math.PI*2); ctx.fill();
+  ctx.restore();
+  ctx.beginPath(); ctx.ellipse(0, 0, 100, 96, 0, 0, Math.PI*2); ctx.stroke();
+  // Subtle crisp rim highlight line integrating 2D character into 3D lighting
+  ctx.strokeStyle = rimColor; ctx.lineWidth = 3; ctx.globalAlpha = 0.65;
+  ctx.beginPath(); ctx.arc(0, 0, 95, -0.45, 1.15); ctx.stroke();
   ctx.globalAlpha = 1;
 
   // === EYES (REAL BLINKING EYELIDS + PUPIL TRACKING + EXPRESSION STATES!) ===
@@ -461,49 +467,67 @@ function drawArticulatedZanolini(ctx, x, y, scScale, opts) {
   ctx.restore();
 }
 
-// ===== ARTICULATED SUPPORTING CAST (ANIMATED ARMS, LAUGHING MOUTHS, BLINKING, JUMPING, FADING!) =====
+// ===== ARTICULATED SUPPORTING CAST (CRISP 2D FLAT CONTRAST OVER 3D WORLDS!) =====
 function drawArticulatedEnzo(ctx, x, y, sc, t, vol, mocking) {
-  const bounce = mocking ? Math.abs(Math.sin(t * 14)) * 12 : Math.sin(t * 3) * 4;
+  const bounce = mocking ? Math.abs(Math.sin(t * 14)) * 12 : Math.sin(t * 2.8) * 3;
   ctx.save(); ctx.translate(x, y - bounce); ctx.scale(sc, sc);
-  // Legs
-  ctx.fillStyle = '#9C7E54'; ctx.strokeStyle = '#14141A'; ctx.lineWidth = 5;
-  ctx.beginPath(); ctx.roundRect(-42, 150, 32, 130, 10); ctx.fill(); ctx.stroke();
-  ctx.beginPath(); ctx.roundRect(10, 150, 32, 130, 10); ctx.fill(); ctx.stroke();
-  // Navy sweater torso + gold chain
-  ctx.fillStyle = '#1F2C4C';
-  ctx.beginPath(); ctx.roundRect(-62, 10, 124, 152, 28); ctx.fill(); ctx.stroke();
+  // Soft floor contact shadow anchoring 2D character to 3D wood/tile floor!
+  ctx.fillStyle = 'rgba(0,0,0,0.38)';
+  ctx.beginPath(); ctx.ellipse(0, 278, 72, 16, 0, 0, Math.PI*2); ctx.fill();
+  // Legs + shoes
+  ctx.fillStyle = '#A6875B'; ctx.strokeStyle = '#111116'; ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(-42, 146, 32, 126, 10); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.roundRect(10, 146, 32, 126, 10); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#1C1F26';
+  ctx.beginPath(); ctx.ellipse(-28, 274, 22, 10, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(28, 274, 22, 10, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  // Navy sweater torso + white collar + gold chain
+  ctx.fillStyle = '#1E2D52';
+  ctx.beginPath(); ctx.roundRect(-62, 10, 124, 148, 30); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.arc(0, 16, 22, 0, Math.PI); ctx.fill(); ctx.stroke();
   ctx.strokeStyle = '#F4D03F'; ctx.lineWidth = 6;
   ctx.beginPath(); ctx.arc(0, 34, 28, 0.12*Math.PI, 0.88*Math.PI); ctx.stroke();
-  // Pointing arm jabbing rhythmically when mocking!
-  ctx.save(); ctx.translate(54, 48);
-  ctx.rotate(mocking ? (-1.45 + Math.sin(t * 16) * 0.22) : 0.12);
-  ctx.fillStyle = '#1F2C4C'; ctx.strokeStyle = '#14141A'; ctx.lineWidth = 5;
-  ctx.beginPath(); ctx.roundRect(-18, -8, 36, 118, 16); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = '#F7CFB1';
-  ctx.beginPath(); ctx.roundRect(-12, 106, 26, 36, 10); ctx.fill(); ctx.stroke();
-  ctx.restore();
-  // Head (throws back laughing!)
-  ctx.save(); ctx.translate(0, -78); ctx.rotate(mocking ? Math.sin(t * 14) * 0.08 : 0);
-  ctx.fillStyle = '#F7CFB1'; ctx.strokeStyle = '#14141A'; ctx.lineWidth = 5.5;
+  // Arms: pointing jabbing when mocking, ARMS CROSSED arrogantly on stage!
+  ctx.strokeStyle = '#111116'; ctx.lineWidth = 5;
+  if (mocking) {
+    ctx.save(); ctx.translate(54, 46); ctx.rotate(-1.45 + Math.sin(t * 16) * 0.22);
+    ctx.fillStyle = '#1E2D52'; ctx.beginPath(); ctx.roundRect(-18, -8, 36, 118, 16); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#F7CFB1'; ctx.beginPath(); ctx.roundRect(-12, 106, 26, 36, 10); ctx.fill(); ctx.stroke();
+    ctx.restore();
+  } else {
+    // Arrogant crossed arms across chest!
+    ctx.fillStyle = '#253763';
+    ctx.beginPath(); ctx.roundRect(-68, 56, 114, 34, 16); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.roundRect(-46, 76, 114, 34, 16); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#F7CFB1';
+    ctx.beginPath(); ctx.arc(-50, 92, 14, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(52, 72, 14, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  }
+  // Neck + Head
+  ctx.fillStyle = '#E5B492'; ctx.beginPath(); ctx.roundRect(-18, -24, 36, 40, 10); ctx.fill(); ctx.stroke();
+  ctx.save(); ctx.translate(0, -82); ctx.rotate(mocking ? Math.sin(t * 14) * 0.08 : Math.sin(t * 2.5) * 0.03);
+  ctx.fillStyle = '#F7CFB1'; ctx.strokeStyle = '#111116'; ctx.lineWidth = 5.5;
   ctx.beginPath(); ctx.arc(0, 0, 82, 0, Math.PI*2); ctx.fill(); ctx.stroke();
-  // Blonde swept hair
-  ctx.fillStyle = '#F0D366';
+  ctx.fillStyle = '#F2D35E';
   ctx.beginPath(); ctx.arc(0, -14, 82, Math.PI, 0); ctx.quadraticCurveTo(45,-28,0,-36); ctx.quadraticCurveTo(-45,-26,-82,-14); ctx.fill(); ctx.stroke();
-  // Laughing ^ ^ eyes or smug half-lidded eyes
-  ctx.strokeStyle = '#14141A'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+  ctx.strokeStyle = '#111116'; ctx.lineWidth = 5; ctx.lineCap = 'round';
   if (mocking) {
     ctx.beginPath(); ctx.moveTo(-46,-4); ctx.lineTo(-28,-16); ctx.lineTo(-14,-4); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(14,-4); ctx.lineTo(28,-16); ctx.lineTo(46,-4); ctx.stroke();
-    // Rapid laughing mouth!
     const mo = 16 + Math.abs(Math.sin(t * 18)) * 18;
     ctx.fillStyle = '#6E1D26';
     ctx.beginPath(); ctx.moveTo(-30,20); ctx.quadraticCurveTo(0,20+mo,30,20); ctx.closePath(); ctx.fill(); ctx.stroke();
   } else {
+    const bl = blinkAmount(t, 0.7);
     [-26,26].forEach(ex=>{
       ctx.fillStyle='#FFFFFF'; ctx.beginPath(); ctx.arc(ex,-4,14,0,Math.PI*2); ctx.fill(); ctx.stroke();
-      ctx.fillStyle='#14141A'; ctx.beginPath(); ctx.arc(ex+2,-4,6,0,Math.PI*2); ctx.fill();
-      ctx.fillStyle='#F7CFB1'; ctx.fillRect(ex-16,-20,32,14);
-      ctx.beginPath(); ctx.moveTo(ex-14,-6); ctx.lineTo(ex+14,-6); ctx.stroke();
+      ctx.save(); ctx.beginPath(); ctx.arc(ex,-4,13,0,Math.PI*2); ctx.clip();
+      ctx.fillStyle='#111116'; ctx.beginPath(); ctx.arc(ex+2,-4,6,0,Math.PI*2); ctx.fill();
+      const lid = Math.max(0.42, bl);
+      ctx.fillStyle='#F7CFB1'; ctx.fillRect(ex-16,-20,32,28*lid);
+      ctx.beginPath(); ctx.moveTo(ex-14,-20+28*lid); ctx.lineTo(ex+14,-20+28*lid); ctx.stroke();
+      ctx.restore();
+      ctx.beginPath(); ctx.arc(ex,-4,14,0,Math.PI*2); ctx.stroke();
     });
     ctx.beginPath(); ctx.moveTo(-20,28); ctx.quadraticCurveTo(0,40,22,24); ctx.stroke();
   }
@@ -515,28 +539,24 @@ function drawArticulatedKaua(ctx, x, y, sc, t) {
   const jump = Math.abs(Math.sin(t * 7.5)) * 42;
   const pump = Math.sin(t * 15) * 0.22;
   ctx.save(); ctx.translate(x, y - jump); ctx.scale(sc, sc);
-  // Legs + shorts
   ctx.strokeStyle='#8D5524'; ctx.lineWidth=18; ctx.lineCap='round';
   ctx.beginPath(); ctx.moveTo(-24,132); ctx.lineTo(-28,205); ctx.moveTo(24,132); ctx.lineTo(28,205); ctx.stroke();
-  ctx.fillStyle='#2563EB'; ctx.strokeStyle='#14141A'; ctx.lineWidth=5;
+  ctx.fillStyle='#2563EB'; ctx.strokeStyle='#111116'; ctx.lineWidth=5;
   ctx.beginPath(); ctx.roundRect(-54,104,108,52,12); ctx.fill(); ctx.stroke();
-  // Pumping raised arms!
   [-1, 1].forEach(side => {
     ctx.save(); ctx.translate(side*50, 32); ctx.rotate(side * (-2.35 + pump));
-    ctx.fillStyle='#8D5524'; ctx.strokeStyle='#14141A'; ctx.lineWidth=5;
+    ctx.fillStyle='#8D5524'; ctx.strokeStyle='#111116'; ctx.lineWidth=5;
     ctx.beginPath(); ctx.roundRect(-14,-8,28,118,14); ctx.fill(); ctx.stroke();
     ctx.restore();
   });
-  // Yellow jersey
-  ctx.fillStyle='#FACC15'; ctx.strokeStyle='#14141A'; ctx.lineWidth=5.5;
+  ctx.fillStyle='#FACC15'; ctx.strokeStyle='#111116'; ctx.lineWidth=5.5;
   ctx.beginPath(); ctx.roundRect(-56,8,112,108,24); ctx.fill(); ctx.stroke();
-  // Head
   ctx.save(); ctx.translate(0, -68); ctx.rotate(Math.sin(t*7.5)*0.08);
   ctx.fillStyle='#8D5524'; ctx.beginPath(); ctx.arc(0,0,70,0,Math.PI*2); ctx.fill(); ctx.stroke();
-  ctx.fillStyle='#14141A'; ctx.beginPath(); ctx.arc(0,-14,68,Math.PI,0); ctx.fill();
+  ctx.fillStyle='#111116'; ctx.beginPath(); ctx.arc(0,-14,68,Math.PI,0); ctx.fill();
   const bl = blinkAmount(t, 1.1);
   [-22,22].forEach(ex=>{
-    ctx.fillStyle='#14141A'; ctx.beginPath(); ctx.ellipse(ex,-6,7.5,7.5*(1-bl*0.85),0,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle='#111116'; ctx.beginPath(); ctx.ellipse(ex,-6,7.5,7.5*(1-bl*0.85),0,0,Math.PI*2); ctx.fill();
   });
   ctx.fillStyle='#6E1D26'; ctx.beginPath(); ctx.moveTo(-28,14); ctx.quadraticCurveTo(0,48,28,14); ctx.closePath(); ctx.fill(); ctx.stroke();
   ctx.restore();
@@ -547,28 +567,21 @@ function drawArticulatedGhostEnzo(ctx, x, y, sc, t, vol) {
   const shivX = Math.sin(t * 36) * 3.5;
   const shivY = Math.cos(t * 28) * 2.5;
   ctx.save(); ctx.translate(x + shivX, y + shivY); ctx.scale(sc, sc);
-  ctx.globalAlpha = 0.72 + Math.sin(t * 7) * 0.08;
-  ctx.shadowColor = '#BFD8FF'; ctx.shadowBlur = 24;
-  // Coat
-  ctx.fillStyle='#24334C'; ctx.strokeStyle='#14141A'; ctx.lineWidth=5.5;
+  ctx.globalAlpha = 0.78 + Math.sin(t * 7) * 0.08;
+  ctx.shadowColor = '#BFD8FF'; ctx.shadowBlur = 18;
+  ctx.fillStyle='#24334C'; ctx.strokeStyle='#111116'; ctx.lineWidth=5.5;
   ctx.beginPath(); ctx.moveTo(-98,250); ctx.bezierCurveTo(-102,95,-68,26,0,26); ctx.bezierCurveTo(68,26,102,95,98,250); ctx.closePath(); ctx.fill(); ctx.stroke();
-  // Neck + Pale Head
   ctx.fillStyle='#CBD5E1'; ctx.beginPath(); ctx.roundRect(-22,-32,44,64,12); ctx.fill(); ctx.stroke();
   ctx.save(); ctx.translate(0, -108); ctx.rotate(Math.sin(t * 12) * 0.04);
-  const gg = ctx.createRadialGradient(-20,-20,12,0,0,108);
-  gg.addColorStop(0,'#F8FAFC'); gg.addColorStop(1,'#CBD5E1');
-  ctx.fillStyle=gg; ctx.beginPath(); ctx.arc(0,0,98,0,Math.PI*2); ctx.fill(); ctx.stroke();
-  // Grey hair tufts
+  ctx.fillStyle='#E8EEF5'; ctx.beginPath(); ctx.arc(0,0,98,0,Math.PI*2); ctx.fill(); ctx.stroke();
   ctx.fillStyle='#94A3B8';
   ctx.beginPath(); ctx.arc(-92,-24,24,0,Math.PI*2); ctx.fill(); ctx.stroke();
   ctx.beginPath(); ctx.arc(92,-24,24,0,Math.PI*2); ctx.fill(); ctx.stroke();
-  // Darting terrified white eyes w/ tiny pinpoint pupils!
   const dx = Math.sin(t * 9) * 3;
   [-36, 36].forEach(ex=>{
     ctx.fillStyle='#FFFFFF'; ctx.beginPath(); ctx.arc(ex,-8,25,0,Math.PI*2); ctx.fill(); ctx.stroke();
-    ctx.fillStyle='#14141A'; ctx.beginPath(); ctx.arc(ex+dx,-8,4.8,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle='#111116'; ctx.beginPath(); ctx.arc(ex+dx,-8,4.8,0,Math.PI*2); ctx.fill();
   });
-  // Trembling pleading mouth driven by voice RMS!
   const mh = 12 + vol * 24;
   ctx.fillStyle='#6E1D26'; ctx.beginPath(); ctx.ellipse(0, 44, 22, mh, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
   ctx.restore();
@@ -577,42 +590,75 @@ function drawArticulatedGhostEnzo(ctx, x, y, sc, t, vol) {
 }
 
 function drawArticulatedJairGhost(ctx, x, y, sc, t, localT) {
-  const rise = localT * 38;
-  const fade = Math.max(0.12, 0.85 - localT * 0.16);
-  ctx.save(); ctx.translate(x + Math.sin(t*2)*8, y - rise); ctx.scale(sc, sc);
+  // Full 2D upper-body ghost rising cleanly OUT of the real 3D wool coat on the leather armchair!
+  const rise = Math.min(85, localT * 22);
+  const fade = Math.max(0.18, 0.88 - localT * 0.14);
+  ctx.save(); ctx.translate(x + Math.sin(t * 2.2) * 6, y - rise); ctx.scale(sc, sc);
   ctx.globalAlpha = fade;
-  ctx.shadowColor = '#DBEAFE'; ctx.shadowBlur = 22;
-  ctx.fillStyle='#DCE6F2'; ctx.strokeStyle='#334155'; ctx.lineWidth=4.5;
-  ctx.beginPath(); ctx.arc(0,0,74,0,Math.PI*2); ctx.fill(); ctx.stroke();
-  ctx.fillStyle='#94A3B8';
-  ctx.beginPath(); ctx.arc(-70,-16,18,0,Math.PI*2); ctx.fill(); ctx.stroke();
-  ctx.beginPath(); ctx.arc(70,-16,18,0,Math.PI*2); ctx.fill(); ctx.stroke();
-  [-24,24].forEach(ex=>{
-    ctx.fillStyle='#FFFFFF'; ctx.beginPath(); ctx.arc(ex,-6,14,0,Math.PI*2); ctx.fill(); ctx.stroke();
-    ctx.fillStyle='#1E293B'; ctx.beginPath(); ctx.arc(ex,-6,4,0,Math.PI*2); ctx.fill();
+  ctx.shadowColor = '#DBEAFE'; ctx.shadowBlur = 18;
+  ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 4.5;
+  // Translucent 2D shoulders & cardigan fading softly at waist into the real 3D coat!
+  const tg = ctx.createLinearGradient(0, 58, 0, 210);
+  tg.addColorStop(0, 'rgba(148,163,184,0.88)'); tg.addColorStop(0.7, 'rgba(148,163,184,0.45)'); tg.addColorStop(1, 'rgba(148,163,184,0)');
+  ctx.fillStyle = tg;
+  ctx.beginPath(); ctx.moveTo(-78, 200); ctx.bezierCurveTo(-82, 102, -52, 62, 0, 62); ctx.bezierCurveTo(52, 62, 82, 102, 78, 200); ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  // Gently waving ghostly goodbye arm!
+  ctx.save(); ctx.translate(68, 92); ctx.rotate(-2.1 + Math.sin(t * 6) * 0.25);
+  ctx.fillStyle = 'rgba(148,163,184,0.75)';
+  ctx.beginPath(); ctx.roundRect(-14, -6, 28, 92, 14); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = 'rgba(226,232,240,0.88)';
+  ctx.beginPath(); ctx.arc(0, 92, 16, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  ctx.restore();
+  // Elderly 2D head with gentle peaceful smile & blinking eyes
+  ctx.fillStyle = '#E2EAF4';
+  ctx.beginPath(); ctx.arc(0, 0, 74, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#94A3B8';
+  ctx.beginPath(); ctx.arc(-70, -14, 20, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.arc(70, -14, 20, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+  [-24, 24].forEach(ex=>{
+    ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.arc(ex, -6, 15, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#1E293B'; ctx.beginPath(); ctx.arc(ex, -6, 4.5, 0, Math.PI*2); ctx.fill();
   });
-  ctx.beginPath(); ctx.moveTo(-18,26); ctx.quadraticCurveTo(0,38,18,26); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(-18, 26); ctx.quadraticCurveTo(0, 38, 18, 26); ctx.stroke();
   ctx.globalAlpha = 1;
   ctx.restore();
 }
 
 function drawArticulatedChoir(ctx, w, h, t) {
-  [-240, -135, 135, 240].forEach((ox, i) => {
-    const sway = Math.sin(t * 5 + i * 0.9) * 0.08;
-    const open = 10 + Math.abs(Math.sin(t * 10 + i * 1.4)) * 14;
-    ctx.save(); ctx.translate(w/2 + ox, h*0.64); ctx.rotate(sway); ctx.scale(0.68, 0.68);
-    ctx.fillStyle='#A61C24'; ctx.strokeStyle='#14141A'; ctx.lineWidth=5;
-    ctx.beginPath(); ctx.moveTo(-64,210); ctx.lineTo(-42,10); ctx.lineTo(42,10); ctx.lineTo(64,210); ctx.closePath(); ctx.fill(); ctx.stroke();
-    // Songbook
-    ctx.fillStyle='#E8DEC5'; ctx.beginPath(); ctx.roundRect(-42,84,84,64,8); ctx.fill(); ctx.stroke();
-    // Head
-    ctx.fillStyle='#F7CFB1'; ctx.beginPath(); ctx.arc(0,-64,66,0,Math.PI*2); ctx.fill(); ctx.stroke();
-    ctx.fillStyle=['#5C3A21','#2B1B14','#D4A017','#3E2723'][i];
-    ctx.beginPath(); ctx.arc(0,-76,66,Math.PI,0); ctx.fill(); ctx.stroke();
-    // Singing closed eyes + animated O mouth!
-    ctx.beginPath(); ctx.arc(-22,-66,10,0.15*Math.PI,0.85*Math.PI); ctx.stroke();
-    ctx.beginPath(); ctx.arc(22,-66,10,0.15*Math.PI,0.85*Math.PI); ctx.stroke();
-    ctx.fillStyle='#6E1D26'; ctx.beginPath(); ctx.ellipse(0,-30,14,open,0,0,Math.PI*2); ctx.fill(); ctx.stroke();
+  [-250, -140, 140, 250].forEach((ox, i) => {
+    const sway = Math.sin(t * 4.5 + i * 0.85) * 0.06;
+    const open = 10 + Math.abs(Math.sin(t * 10 + i * 1.4)) * 13;
+    ctx.save(); ctx.translate(w/2 + ox, h*0.64); ctx.rotate(sway); ctx.scale(0.72, 0.72);
+    // Floor contact shadow on 3D wood stage
+    ctx.fillStyle = 'rgba(0,0,0,0.34)';
+    ctx.beginPath(); ctx.ellipse(0, 224, 62, 14, 0, 0, Math.PI*2); ctx.fill();
+    // Shoes
+    ctx.fillStyle = '#1C1F26'; ctx.strokeStyle = '#111116'; ctx.lineWidth = 4.5;
+    ctx.beginPath(); ctx.ellipse(-22, 222, 18, 9, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(22, 222, 18, 9, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    // Rounded natural choir robe with shoulders & sleeves!
+    ctx.fillStyle = '#9E1B24'; ctx.strokeStyle = '#111116'; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(-64, 218); ctx.bezierCurveTo(-68, 90, -56, 12, 0, 12); ctx.bezierCurveTo(56, 12, 68, 90, 64, 218); ctx.closePath(); ctx.fill(); ctx.stroke();
+    // White choir collar
+    ctx.fillStyle = '#F8FAFC'; ctx.beginPath(); ctx.moveTo(-26, 14); ctx.lineTo(0, 44); ctx.lineTo(26, 14); ctx.closePath(); ctx.fill(); ctx.stroke();
+    // Bent arms + hands holding open songbook!
+    ctx.fillStyle = '#8A161E';
+    ctx.beginPath(); ctx.roundRect(-72, 46, 36, 76, 16); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.roundRect(36, 46, 36, 76, 16); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#F2E7CE';
+    ctx.beginPath(); ctx.moveTo(-48, 86); ctx.lineTo(0, 96); ctx.lineTo(48, 86); ctx.lineTo(44, 152); ctx.lineTo(0, 160); ctx.lineTo(-44, 152); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(0, 96); ctx.lineTo(0, 160); ctx.stroke();
+    ctx.fillStyle = '#F7CFB1';
+    ctx.beginPath(); ctx.arc(-46, 118, 12, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(46, 118, 12, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    // Head + hair + singing mouth!
+    ctx.fillStyle = '#F7CFB1'; ctx.beginPath(); ctx.arc(0, -58, 64, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = ['#5C3A21','#2B1B14','#D4A017','#3E2723'][i];
+    ctx.beginPath(); ctx.arc(0, -70, 64, Math.PI, 0); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(-20, -60, 10, 0.15*Math.PI, 0.85*Math.PI); ctx.stroke();
+    ctx.beginPath(); ctx.arc(20, -60, 10, 0.15*Math.PI, 0.85*Math.PI); ctx.stroke();
+    ctx.fillStyle = '#6E1D26'; ctx.beginPath(); ctx.ellipse(0, -24, 14, open, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
     ctx.restore();
   });
 }
